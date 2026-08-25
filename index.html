@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee|Made by Delger</title>
+    <link rel="stylesheet" href="project.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Material+Symbols
++Outlined:opsz, wght, FILL, GRAD@24,400,0,0"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="w-screen h-screen">
+      <div class="navbar flex justify-between px-20 items-center border-b h-20">
+        <a href="#" class="text-white text-3xl font-bold hover:text-red-300">
+          Coffee<span class="text-yellow-600">.</span>
+        </a>
+        <ul class="links flex items-center gap-8 mx=20">
+          <li>
+            <a href="#" class="text-white hover:text-red-300 transition-colors"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="#products"
+              class="text-white hover:text-red-300 transition-colors"
+              >Products</a
+            >
+          </li>
+          <li>
+            <a
+              href="#testimonials"
+              class="text-white hover:text-red-300 transition-colors"
+              >Testimonials</a
+            >
+          </li>
+          <li>
+            <a
+              href="#contact"
+              class="text-white hover:text-beige-800 transition-colors"
+              >Contact us</a
+            >
+          </li>
+        </ul>
+      </div>
+      <br />
+
+      <section
+        id="home"
+        class="hero-section flex justify-start items-center mt-12"
+      >
+        <div class="content flex flex-col text-white text-3xl mx-30">
+          <h1 class="font-bold text-4xl max-w-[400px]">
+            Start Your Day With A Fresh Coffee.
+          </h1>
+          <p class="leading-normal w-96">
+            Coffee is a fresh and beloved drink that many of us love. We serve
+            you authentic, delicous taste made with love and joy.
+          </p>
+
+          <button
+            class="text-white hover:text-[#cc0066] transiton-colors h-14 ml-[70px] w-56 bg-[#800000] rounded-xl mb-5 cursor-pointer"
+          >
+            Order now
+          </button>
+        </div>
+      </section>
+    </header>
+    <section id="products" class="w-screen bg-black py-16">
+      <h2 class="text-white text-4xl font-bold text-center">
+        Our <span class="text-yellow-600">Products</span>
+      </h2>
+
+      <div
+        class="flex justify-between items-center grid grid-cols-3 gap-6 mt-10"
+      >
+        <div class="bg-neutral-900 text-center p-6 rounded">
+          <h3 class="text-white text-xl font-bold">Classic Espresso</h3>
+          <p class="text-white">Bold and full-bodied.</p>
+          <p class="text-yellow-600 font-bold">$4.50</p>
+          <button
+            class="bg-red-400 text-black hover:text-white transition-colors px-4 py-2 rounded mt-2 cursor-pointer"
+          >
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="bg-neutral-900 text-center p-6 rounded">
+          <h3 class="text-white text-xl font-bold">Vanilla Latte</h3>
+          <p class="text-white">Smooth espresso with steamed milk.</p>
+          <p class="text-yellow-600 font-bold">$5.25</p>
+          <button
+            class="bg-red-400 text-black hover:text-white transition-colors px-4 py-2 rounded mt-2 cursor-pointer"
+          >
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="bg-neutral-900 text-center p-6 rounded">
+          <h3 class="text-white text-xl font-bold">Iced Caramel Macchiato</h3>
+          <p class="text-white">Cold, sweet, caramel drizzle.</p>
+          <p class="text-yellow-600 font-bold">$5.75</p>
+          <button
+            class="bg-red-400 text-black hover:text-white transition-colors px-4 py-2 rounded mt-2 cursor-pointer"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="w-screen bg-[#F5E6D3] py-16">
+      <h2 class="text-black font-bold text-center text-3xl">Testimonials</h2>
+      <p class="text-center text-neutral-700 mt-2">
+        What our customers are saying
+      </p>
+
+      <div
+        class="flex justify-center items-stretch flex-wrap gap-6 mt-10 px-20"
+      >
+        <div class="bg-white rounded-lg p-6 max-w-sm shadow-md flex flex-col">
+          <p class="text-yellow-600 text-xl mb-2">
+            &#9733;&#9733;&#9733;&#9733;&#9733;
+          </p>
+          <p class="text-neutral-700 italic flex-grow">
+            "Best espresso I've had outside of Italy. I stop here every single
+            morning before work."
+          </p>
+          <p class="text-black font-bold mt-4">— Sarah Johnson</p>
+        </div>
+
+        <div class="bg-white rounded-lg p-6 max-w-sm shadow-md flex flex-col">
+          <p class="text-yellow-600 text-xl mb-2">
+            &#9733;&#9733;&#9733;&#9733;&#9733;
+          </p>
+          <p class="text-neutral-700 italic flex-grow">
+            "The vanilla latte is my go-to. Cozy atmosphere and the staff always
+            remember my order."
+          </p>
+          <p class="text-black font-bold mt-4">— Michael Chen</p>
+        </div>
+
+        <div class="bg-white rounded-lg p-6 max-w-sm shadow-md flex flex-col">
+          <p class="text-yellow-600 text-xl mb-2">
+            &#9733;&#9733;&#9733;&#9733;&#9733;
+          </p>
+          <p class="text-neutral-700 italic flex-grow">
+            "Iced caramel macchiato hits different here. Worth every penny, and
+            the service is super fast."
+          </p>
+          <p class="text-black font-bold mt-4">— Amara Diaz</p>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      id="contact"
+      class="w-screen bg-black py-16 border-t border-neutral-800"
+    >
+      <h2 class="text-white text-4xl font-bold text-center">
+        Contact <span class="text-yellow-600">Us</span>
+      </h2>
+
+      <p class="text-center text-neutral-400 mt-2">@brewandbean</p>
+
+      <div class="flex justify-center items-center gap-8 mt-8">
+        <a
+          href="#"
+          class="text-white hover:text-yellow-600 transition-colors text-3xl"
+          ><i class="fa-brands fa-instagram"></i
+        ></a>
+        <a
+          href="#"
+          class="text-white hover:text-yellow-600 transition-colors text-3xl"
+          ><i class="fa-brands fa-facebook"></i
+        ></a>
+        <a
+          href="#"
+          class="text-white hover:text-yellow-600 transition-colors text-3xl"
+          ><i class="fa-brands fa-tiktok"></i
+        ></a>
+        <a
+          href="#"
+          class="text-white hover:text-yellow-600 transition-colors text-3xl"
+          ><i class="fa-brands fa-x-twitter"></i
+        ></a>
+      </div>
+
+      <p class="text-center text-neutral-500 mt-12">
+        &copy; 2026 Coffee. All rights reserved.
+      </p>
+    </footer>
+  </body>
+</html>
